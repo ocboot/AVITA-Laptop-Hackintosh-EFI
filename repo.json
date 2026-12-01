@@ -1,0 +1,28 @@
+{
+  "repo": "AVITA-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "AVITA Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for AVITA Laptop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "avita"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/AVITA/Liber v14",
+      "slug": "avita-liber-v14-efi",
+      "title_en": "AVITA Liber v14",
+      "folder": "AVITA-Liber-v14",
+      "version": "1.0.8"
+    }
+  ]
+}
