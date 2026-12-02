@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **AVITA Liber v14** — [EFI Download](https://github.com/ocboot/AVITA-Laptop-Hackintosh-EFI/releases/download/latest/AVITA-Liber-v14-EFI.7z) · [Details](https://ocboot.com/avita-liber-v14-efi/)
+- **AVITA Liber v14** — [EFI Download](https://github.com/ocboot/AVITA-Laptop-Hackintosh-EFI/releases/download/latest/AVITA-Liber-v14-EFI.7z) · [Details](https://ocboot.com/avita-liber-v14-hackintosh-efi/)
 
 ## Installation Guide
 
